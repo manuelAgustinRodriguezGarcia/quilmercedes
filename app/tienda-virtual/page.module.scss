@@ -1,0 +1,67 @@
+.main {
+  padding-top: 0.8rem;
+}
+
+.content {
+  display: grid;
+  gap: 1rem;
+}
+
+.hero {
+  padding: 1.5rem;
+  text-align: center;
+  display: grid;
+  gap: 0.7rem;
+  justify-items: center;
+}
+
+.iconWrap {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: rgba(3, 99, 222, 0.12);
+  color: var(--color-primary);
+  display: grid;
+  place-items: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 3.2vw, 2rem);
+}
+
+.hero p {
+  margin: 0;
+  color: var(--color-muted);
+  max-width: 62ch;
+  line-height: 1.5;
+}
+
+.form {
+  width: min(100%, 520px);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.form input {
+  width: 100%;
+  min-height: 46px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  color: var(--color-text);
+  padding: 0.65rem 0.8rem;
+}
+
+.feedback {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.error {
+  color: #dc2626;
+}
+
+.success {
+  color: #15803d;
+}

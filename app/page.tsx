@@ -1,64 +1,67 @@
-import Image from "next/image";
+import { Clock3, Phone, ShieldCheck, Truck } from "lucide-react";
+import SiteHeader from "@/components/site-header";
+import styles from "./page.module.scss";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="page-shell">
+      <SiteHeader />
+      <main className={styles.main}>
+        <section className={`${styles.hero} card`}>
+          <h1>Somos Quilmercedes!</h1>
+          <p>
+            Estamos preparando nuestra nueva experiencia online para que
+            encuentres todo lo que necesitás de forma simple, clara y rápida.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+          <div className={styles.badgeRow}>
+            <span className={styles.badge}>
+              <Truck size={15} />
+              Stock actualizado
+            </span>
+            <span className={styles.badge}>
+              <ShieldCheck size={15} />
+              Atención personalizada
+            </span>
+          </div>
+        </section>
+
+        <section className={styles.grid}>
+          <article className={`${styles.box} card`}>
+            <h2 className={styles.boxTitle}>
+              <Phone size={18} color="#0363DE" />
+              Contacto
+            </h2>
+            <p>Teléfono: 1140511654</p>
+            <p>Pronto vas a poder comprar directo desde la Tienda Virtual.</p>
+          </article>
+
+          <article className={`${styles.box} card`}>
+            <h2 className={styles.boxTitle}>
+              <Clock3 size={18} color="#0363DE" />
+              Horarios
+            </h2>
+            <div className={styles.hours}>
+              <p>Lunes a viernes: 8:30 a 17:00</p>
+              <p>Sábados: 8:30 a 12:30</p>
+            </div>
+          </article>
+        </section>
+
+        <section className={`${styles.box} card`}>
+          <h2 className={styles.boxTitle}>¿Dónde estamos?</h2>
+          <div className={styles.mapWrap}>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3278.273042373518!2d-58.28924682341216!3d-34.74871416517177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a32dd35728d13f%3A0x832b6fbc3fb7c4e8!2sQUILMERCEDES%20S.R.L!5e0!3m2!1ses-419!2sar!4v1777398653175!5m2!1ses-419!2sar"
+              width="800"
+              height="600"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Mapa Quilmercedes"
+              allowFullScreen
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+          </div>
+        </section>
       </main>
     </div>
   );
