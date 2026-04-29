@@ -1,4 +1,4 @@
-import { Clock3, Phone, ShieldCheck, Truck } from "lucide-react";
+import { Clock3, FileSpreadsheet, Handshake, Phone } from "lucide-react";
 import SiteHeader from "@/components/site-header";
 import styles from "./page.module.scss";
 
@@ -15,11 +15,11 @@ export default function Home() {
           </p>
           <div className={styles.badgeRow}>
             <span className={styles.badge}>
-              <Truck size={15} />
+              <FileSpreadsheet size={15} />
               Stock actualizado
             </span>
             <span className={styles.badge}>
-              <ShieldCheck size={15} />
+              <Handshake size={15} />
               Atención personalizada
             </span>
           </div>
@@ -32,7 +32,6 @@ export default function Home() {
               Contacto
             </h2>
             <p>Teléfono: 1140511654</p>
-            <p>Pronto vas a poder comprar directo desde la Tienda Virtual.</p>
           </article>
 
           <article className={`${styles.box} card`}>
